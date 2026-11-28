@@ -1,3 +1,9 @@
+## @newhighsco/commitlint-config [1.3.9](https://github.com/newhighsco/config/compare/@newhighsco/commitlint-config@1.3.8...@newhighsco/commitlint-config@1.3.9) (2026-11-28)
+
+### Bug Fixes
+
+* **deps:** update commitlint monorepo to v21.3.0 ([#2906](https://github.com/newhighsco/config/issues/2906)) ([58e6a20](https://github.com/newhighsco/config/commit/58e6a2070448cc55da7565513e9ef384f87e3a5d))
+
 ## @newhighsco/commitlint-config [1.3.8](https://github.com/newhighsco/config/compare/@newhighsco/commitlint-config@1.3.7...@newhighsco/commitlint-config@1.3.8) (2026-10-18)
 
 ### Bug Fixes
