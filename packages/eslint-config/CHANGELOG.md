@@ -1,3 +1,9 @@
+## @newhighsco/eslint-config [7.1.81](https://github.com/newhighsco/config/compare/@newhighsco/eslint-config@7.1.80...@newhighsco/eslint-config@7.1.81) (2026-12-01)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-storybook to v10.6.10 ([#2908](https://github.com/newhighsco/config/issues/2908)) ([96ef29e](https://github.com/newhighsco/config/commit/96ef29efd7889d2e5ff6ac9a15834614a2d5e853))
+
 ## @newhighsco/eslint-config [7.1.80](https://github.com/newhighsco/config/compare/@newhighsco/eslint-config@7.1.79...@newhighsco/eslint-config@7.1.80) (2026-11-28)
 
 ### Bug Fixes
