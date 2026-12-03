@@ -1,3 +1,9 @@
+## @newhighsco/prettier-config [2.3.20](https://github.com/newhighsco/config/compare/@newhighsco/prettier-config@2.3.19...@newhighsco/prettier-config@2.3.20) (2026-12-03)
+
+### Bug Fixes
+
+* **deps:** update dependency prettier to v3.10.2 ([#2912](https://github.com/newhighsco/config/issues/2912)) ([ef43501](https://github.com/newhighsco/config/commit/ef4350196d53794580b00168b3221b50405ab6d8))
+
 ## @newhighsco/prettier-config [2.3.19](https://github.com/newhighsco/config/compare/@newhighsco/prettier-config@2.3.18...@newhighsco/prettier-config@2.3.19) (2026-11-13)
 
 ### Bug Fixes
