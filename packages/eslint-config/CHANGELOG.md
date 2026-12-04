@@ -1,3 +1,9 @@
+## @newhighsco/eslint-config [7.1.82](https://github.com/newhighsco/config/compare/@newhighsco/eslint-config@7.1.81...@newhighsco/eslint-config@7.1.82) (2026-12-04)
+
+### Bug Fixes
+
+* **deps:** update dependency @eslint/json to v2.1.2 ([#2914](https://github.com/newhighsco/config/issues/2914)) ([08a1fc3](https://github.com/newhighsco/config/commit/08a1fc371a2db65049d95ce72101b83182ff6cc7))
+
 ## @newhighsco/eslint-config [7.1.81](https://github.com/newhighsco/config/compare/@newhighsco/eslint-config@7.1.80...@newhighsco/eslint-config@7.1.81) (2026-12-01)
 
 ### Bug Fixes
