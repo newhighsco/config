@@ -1,3 +1,9 @@
+## @newhighsco/postcss-config [4.0.100](https://github.com/newhighsco/config/compare/@newhighsco/postcss-config@4.0.99...@newhighsco/postcss-config@4.0.100) (2026-12-04)
+
+### Bug Fixes
+
+* **deps:** update dependency caniuse-lite to v1.0.30001830 ([#2913](https://github.com/newhighsco/config/issues/2913)) ([7609429](https://github.com/newhighsco/config/commit/7609429f1acdf3ac1de65290ec76851de42b2509))
+
 ## @newhighsco/postcss-config [4.0.99](https://github.com/newhighsco/config/compare/@newhighsco/postcss-config@4.0.98...@newhighsco/postcss-config@4.0.99) (2026-11-30)
 
 ### Bug Fixes
