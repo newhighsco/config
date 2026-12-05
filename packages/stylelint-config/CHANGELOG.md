@@ -1,3 +1,9 @@
+## @newhighsco/stylelint-config [5.0.3](https://github.com/newhighsco/config/compare/@newhighsco/stylelint-config@5.0.2...@newhighsco/stylelint-config@5.0.3) (2026-12-05)
+
+### Bug Fixes
+
+* **deps:** update dependency stylelint-config-css-modules to v4.7.0 ([#2915](https://github.com/newhighsco/config/issues/2915)) ([15cd2b0](https://github.com/newhighsco/config/commit/15cd2b03fd05be3696819b3b1d17a99b29fc8040))
+
 ## @newhighsco/stylelint-config [5.0.2](https://github.com/newhighsco/config/compare/@newhighsco/stylelint-config@5.0.1...@newhighsco/stylelint-config@5.0.2) (2026-12-02)
 
 ### Bug Fixes
