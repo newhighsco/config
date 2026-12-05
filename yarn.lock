@@ -1631,7 +1631,7 @@ __metadata:
   resolution: "@newhighsco/stylelint-config@workspace:packages/stylelint-config"
   dependencies:
     stylelint: "npm:18.2.0"
-    stylelint-config-css-modules: "npm:4.6.0"
+    stylelint-config-css-modules: "npm:4.7.0"
     stylelint-config-standard-scss: "npm:18.0.0"
     stylelint-junit-formatter: "npm:0.2.2"
     stylelint-order: "npm:9.0.0"
@@ -12963,17 +12963,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"stylelint-config-css-modules@npm:4.6.0":
-  version: 4.6.0
-  resolution: "stylelint-config-css-modules@npm:4.6.0"
+"stylelint-config-css-modules@npm:4.7.0":
+  version: 4.7.0
+  resolution: "stylelint-config-css-modules@npm:4.7.0"
   dependencies:
-    stylelint-scss: "npm:^7.0.0"
+    stylelint-scss: "npm:^7.5.0"
   peerDependencies:
-    stylelint: ^14.5.1 || ^15.0.0 || ^16.0.0 || ^17.0.0
+    stylelint: ^14.5.1 || ^15.0.0 || ^16.0.0 || ^17.0.0 || ^18.0.0
   dependenciesMeta:
     stylelint-scss:
       optional: true
-  checksum: 10c0/b6ff7e20d6b87627cd828304a88d3f3f312244544f190af3d80a8688d035d30cc0f9a6e9de3eb9839b8eee925845a536a1034570077713388c5fbd6ef0e68489
+  checksum: 10c0/743b1564b61ff3605b01ce160923728030fae3e920b79459e454f5d14b293810a1c9e56c4dbe94f2677ba2a0ffb826088fc7fe43200d7a1710b5366e553792f8
   languageName: node
   linkType: hard
 
@@ -13063,7 +13063,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"stylelint-scss@npm:^7.0.0, stylelint-scss@npm:^7.5.0":
+"stylelint-scss@npm:^7.5.0":
   version: 7.5.0
   resolution: "stylelint-scss@npm:7.5.0"
   dependencies:
