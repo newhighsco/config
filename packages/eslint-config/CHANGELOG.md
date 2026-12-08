@@ -1,3 +1,9 @@
+## @newhighsco/eslint-config [7.1.85](https://github.com/newhighsco/config/compare/@newhighsco/eslint-config@7.1.84...@newhighsco/eslint-config@7.1.85) (2026-12-08)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-cypress to v7.2.1 ([#2921](https://github.com/newhighsco/config/issues/2921)) ([c3a41fb](https://github.com/newhighsco/config/commit/c3a41fb7a47cdfab36f583a0df6632f7edcf6b1b))
+
 ## @newhighsco/eslint-config [7.1.84](https://github.com/newhighsco/config/compare/@newhighsco/eslint-config@7.1.83...@newhighsco/eslint-config@7.1.84) (2026-12-08)
 
 ### Bug Fixes
