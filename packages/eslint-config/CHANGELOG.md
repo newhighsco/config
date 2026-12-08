@@ -1,3 +1,9 @@
+## @newhighsco/eslint-config [7.1.83](https://github.com/newhighsco/config/compare/@newhighsco/eslint-config@7.1.82...@newhighsco/eslint-config@7.1.83) (2026-12-08)
+
+### Bug Fixes
+
+* **deps:** update dependency typescript-eslint to v8.75.0 ([#2919](https://github.com/newhighsco/config/issues/2919)) ([719d58f](https://github.com/newhighsco/config/commit/719d58fb57f7ca72572d716b7ecd16977b74d9dc))
+
 ## @newhighsco/eslint-config [7.1.82](https://github.com/newhighsco/config/compare/@newhighsco/eslint-config@7.1.81...@newhighsco/eslint-config@7.1.82) (2026-12-04)
 
 ### Bug Fixes
