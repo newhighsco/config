@@ -1,3 +1,9 @@
+## @newhighsco/eslint-config [7.1.84](https://github.com/newhighsco/config/compare/@newhighsco/eslint-config@7.1.83...@newhighsco/eslint-config@7.1.84) (2026-12-08)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-config-prettier to v10.2.0 ([#2920](https://github.com/newhighsco/config/issues/2920)) ([27e1167](https://github.com/newhighsco/config/commit/27e1167f655ecc5a59ff7831a85f3c62e60acc0b))
+
 ## @newhighsco/eslint-config [7.1.83](https://github.com/newhighsco/config/compare/@newhighsco/eslint-config@7.1.82...@newhighsco/eslint-config@7.1.83) (2026-12-08)
 
 ### Bug Fixes
