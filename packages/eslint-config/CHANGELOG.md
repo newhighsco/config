@@ -1,3 +1,9 @@
+## @newhighsco/eslint-config [7.1.86](https://github.com/newhighsco/config/compare/@newhighsco/eslint-config@7.1.85...@newhighsco/eslint-config@7.1.86) (2026-12-11)
+
+### Bug Fixes
+
+* **eslint:** correctly order javascript rules ([#2923](https://github.com/newhighsco/config/issues/2923)) ([c85d31a](https://github.com/newhighsco/config/commit/c85d31aef51d4b3e057c22a2c128f413b1793884))
+
 ## @newhighsco/eslint-config [7.1.85](https://github.com/newhighsco/config/compare/@newhighsco/eslint-config@7.1.84...@newhighsco/eslint-config@7.1.85) (2026-12-08)
 
 ### Bug Fixes
