@@ -55,9 +55,9 @@ const configs = [
   {
     files: ['**/*.?(c|m)js'],
     ...javascript.configs.recommended,
-    ...prettierRecommended,
     rules: { '@typescript-eslint/no-require-imports': 'off' }
   },
+  { files: ['**/*.?(c|m)js'], ...prettierRecommended },
   // React
   {
     files: ['**/*.{js,ts}x'],
