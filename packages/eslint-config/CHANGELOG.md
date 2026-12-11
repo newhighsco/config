@@ -1,3 +1,9 @@
+## @newhighsco/eslint-config [7.1.87](https://github.com/newhighsco/config/compare/@newhighsco/eslint-config@7.1.86...@newhighsco/eslint-config@7.1.87) (2026-12-11)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint to v10.17.0 ([#2924](https://github.com/newhighsco/config/issues/2924)) ([e09cc62](https://github.com/newhighsco/config/commit/e09cc62ab92bd79b4a19591335d3facb6a3efc3d))
+
 ## @newhighsco/eslint-config [7.1.86](https://github.com/newhighsco/config/compare/@newhighsco/eslint-config@7.1.85...@newhighsco/eslint-config@7.1.86) (2026-12-11)
 
 ### Bug Fixes
