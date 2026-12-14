@@ -1,3 +1,9 @@
+## @newhighsco/release-config [1.5.14](https://github.com/newhighsco/config/compare/%40newhighsco%2Frelease-config%401.5.13...%40newhighsco%2Frelease-config%401.5.14) (2026-12-14)
+
+### Bug Fixes
+
+* **deps:** update semantic-release monorepo ([#2926](https://github.com/newhighsco/config/issues/2926)) ([5a9b973](https://github.com/newhighsco/config/commit/5a9b9737aba81e0c4f1d3107ad7ea75e9ca6a0c2))
+
 ## @newhighsco/release-config [1.5.13](https://github.com/newhighsco/config/compare/@newhighsco/release-config@1.5.12...@newhighsco/release-config@1.5.13) (2026-11-16)
 
 ### Bug Fixes
