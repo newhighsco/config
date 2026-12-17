@@ -1,3 +1,9 @@
+## @newhighsco/release-config [1.5.15](https://github.com/newhighsco/config/compare/%40newhighsco%2Frelease-config%401.5.14...%40newhighsco%2Frelease-config%401.5.15) (2026-12-17)
+
+### Bug Fixes
+
+* **deps:** update dependency conventional-changelog-conventionalcommits to v10 ([#2933](https://github.com/newhighsco/config/issues/2933)) ([63f4dd1](https://github.com/newhighsco/config/commit/63f4dd1dee5c1010bb7c36517ce849ea8978a84a))
+
 ## @newhighsco/release-config [1.5.14](https://github.com/newhighsco/config/compare/%40newhighsco%2Frelease-config%401.5.13...%40newhighsco%2Frelease-config%401.5.14) (2026-12-14)
 
 ### Bug Fixes
