@@ -458,10 +458,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@conventional-changelog/template@npm:^1.4.0":
-  version: 1.4.1
-  resolution: "@conventional-changelog/template@npm:1.4.1"
-  checksum: 10c0/bb788a211075c0ab1d0e7b56ab0e90719a831947d26d8009728453917e54080533c6e4b97f79275e6980e54e22503accefa0fc1993d246361ef3f2afdee4b4fd
+"@conventional-changelog/template@npm:^1.4.0, @conventional-changelog/template@npm:^1.4.2":
+  version: 1.4.2
+  resolution: "@conventional-changelog/template@npm:1.4.2"
+  checksum: 10c0/4411d80ee84bc64d6327fa67c9747c1b1dc6151bbb2af3eca632e5b0e1710b30b8782ac62842a61b37dba049b1986b165b3304c9370278c7332769845d8f29d4
   languageName: node
   linkType: hard
 
@@ -1616,7 +1616,7 @@ __metadata:
     "@semantic-release/github": "npm:13.0.2"
     "@semantic-release/npm": "npm:14.0.1"
     "@semantic-release/release-notes-generator": "npm:15.0.1"
-    conventional-changelog-conventionalcommits: "npm:10.4.1"
+    conventional-changelog-conventionalcommits: "npm:10.4.2"
   peerDependencies:
     semantic-release: ^26
     semantic-release-circleci-orb: ^1
@@ -4611,12 +4611,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"conventional-changelog-conventionalcommits@npm:10.4.1, conventional-changelog-conventionalcommits@npm:^10.0.0":
-  version: 10.4.1
-  resolution: "conventional-changelog-conventionalcommits@npm:10.4.1"
+"conventional-changelog-conventionalcommits@npm:10.4.2, conventional-changelog-conventionalcommits@npm:^10.0.0":
+  version: 10.4.2
+  resolution: "conventional-changelog-conventionalcommits@npm:10.4.2"
   dependencies:
-    "@conventional-changelog/template": "npm:^1.4.0"
-  checksum: 10c0/a03c982c12255025cab0e3197b36e4a7e8cc411f20e8edc22cf86126db870093003472db1019103c6680804750638c96fa96da1c6738e506b790445de3c7b032
+    "@conventional-changelog/template": "npm:^1.4.2"
+  checksum: 10c0/952704d40c70371e1fe3062b4950a595f07207660d70518e00d32b59c6effd174af4b41d2985c2480327c4ec9b221f3c1d6d5dbc6a6e377a8f4d15f5499301f7
   languageName: node
   linkType: hard
 
