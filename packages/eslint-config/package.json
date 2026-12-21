@@ -34,7 +34,7 @@
     "eslint-plugin-storybook": "10.6.11",
     "eslint-plugin-testing-library": "7.16.3",
     "find-up": "8.0.0",
-    "typescript-eslint": "8.76.0"
+    "typescript-eslint": "8.77.0"
   },
   "devDependencies": {
     "@types/react": "19.3.4",
