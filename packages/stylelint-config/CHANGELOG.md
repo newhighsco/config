@@ -1,3 +1,9 @@
+## @newhighsco/stylelint-config [5.0.4](https://github.com/newhighsco/config/compare/%40newhighsco%2Fstylelint-config%405.0.3...%40newhighsco%2Fstylelint-config%405.0.4) (2026-12-23)
+
+### Bug Fixes
+
+* **deps:** update dependency stylelint to v18.3.0 ([#2943](https://github.com/newhighsco/config/issues/2943)) ([b59ee97](https://github.com/newhighsco/config/commit/b59ee97fc2229ae33c6747b9fb7131c037b0fa34))
+
 ## @newhighsco/stylelint-config [5.0.3](https://github.com/newhighsco/config/compare/@newhighsco/stylelint-config@5.0.2...@newhighsco/stylelint-config@5.0.3) (2026-12-05)
 
 ### Bug Fixes
