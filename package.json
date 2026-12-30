@@ -9,7 +9,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/newhighsco/config.git"
+    "url": "git+https://github.com/newhighsco/config.git"
   },
   "homepage": "https://github.com/newhighsco/config#readme",
   "bugs": {
@@ -64,5 +64,6 @@
     "extends": [
       "@newhighsco/stylelint-config"
     ]
-  }
+  },
+  "version": ""
 }
