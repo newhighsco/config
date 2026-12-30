@@ -11,9 +11,6 @@ workflows:
           name: setup
       - newhighsco/test:
           name: test
-          command: yarn test
-          context:
-            - release
           requires:
             - setup
       - newhighsco/release:
