@@ -1,3 +1,9 @@
+## @newhighsco/eslint-config [7.1.94](https://github.com/newhighsco/config/compare/%40newhighsco%2Feslint-config%407.1.93...%40newhighsco%2Feslint-config%407.1.94) (2026-12-31)
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-testing-library to v7.16.4 ([#2947](https://github.com/newhighsco/config/issues/2947)) ([6e4eee3](https://github.com/newhighsco/config/commit/6e4eee3695fd6825622fa787a96ea18a990f86db))
+
 ## @newhighsco/eslint-config [7.1.93](https://github.com/newhighsco/config/compare/%40newhighsco%2Feslint-config%407.1.92...%40newhighsco%2Feslint-config%407.1.93) (2026-12-31)
 
 ### Bug Fixes
