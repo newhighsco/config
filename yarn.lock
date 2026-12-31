@@ -1556,7 +1556,7 @@ __metadata:
     eslint-plugin-react-hooks: "npm:7.1.1"
     eslint-plugin-simple-import-sort: "npm:14.0.0"
     eslint-plugin-storybook: "npm:10.6.11"
-    eslint-plugin-testing-library: "npm:7.16.3"
+    eslint-plugin-testing-library: "npm:7.16.4"
     find-up: "npm:8.0.0"
     typescript-eslint: "npm:8.79.0"
   peerDependencies:
@@ -5737,15 +5737,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-testing-library@npm:7.16.3":
-  version: 7.16.3
-  resolution: "eslint-plugin-testing-library@npm:7.16.3"
+"eslint-plugin-testing-library@npm:7.16.4":
+  version: 7.16.4
+  resolution: "eslint-plugin-testing-library@npm:7.16.4"
   dependencies:
     "@typescript-eslint/scope-manager": "npm:^8.56.0"
     "@typescript-eslint/utils": "npm:^8.56.0"
   peerDependencies:
     eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
-  checksum: 10c0/356ad4363102d34cf0280f8e6c098349aafed324cda5a4955dd366292183f92c7507079259783a37bf007b8d2f368be919a9d88508bb39e662d40f99def80ff1
+  checksum: 10c0/84b1aa810551acc7059ce7affe635e4739e0d1b2a3a43513a4c05cffb2d8801fffcc0198e1d9812f75129c57c1667121d81bcf90040a57661698e00c7aa1c477
   languageName: node
   linkType: hard
 
