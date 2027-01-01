@@ -1,3 +1,9 @@
+## @newhighsco/postcss-config [4.0.105](https://github.com/newhighsco/config/compare/%40newhighsco%2Fpostcss-config%404.0.104...%40newhighsco%2Fpostcss-config%404.0.105) (2027-01-01)
+
+### Bug Fixes
+
+* **deps:** update dependency postcss-preset-env to v11.6.4 ([#2948](https://github.com/newhighsco/config/issues/2948)) ([742ba13](https://github.com/newhighsco/config/commit/742ba137779cc27a14d254776cb70dbc0b6f37e0))
+
 ## @newhighsco/postcss-config [4.0.104](https://github.com/newhighsco/config/compare/%40newhighsco%2Fpostcss-config%404.0.103...%40newhighsco%2Fpostcss-config%404.0.104) (2026-12-17)
 
 ### Bug Fixes
