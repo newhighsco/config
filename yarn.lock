@@ -1488,7 +1488,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@newhighsco/browserslist-config@workspace:packages/browserslist-config"
   dependencies:
-    browserslist: "npm:4.30.0"
+    browserslist: "npm:4.30.1"
     browserslist-config-baseline: "npm:0.5.0"
   languageName: unknown
   linkType: soft
@@ -3894,7 +3894,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"baseline-browser-mapping@npm:^2.11.45, baseline-browser-mapping@npm:^2.5.6":
+"baseline-browser-mapping@npm:^2.11.46, baseline-browser-mapping@npm:^2.5.6":
   version: 2.11.46
   resolution: "baseline-browser-mapping@npm:2.11.46"
   bin:
@@ -4023,18 +4023,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"browserslist@npm:4.30.0, browserslist@npm:^4.24.0, browserslist@npm:^4.29.6, browserslist@npm:^4.30.0":
-  version: 4.30.0
-  resolution: "browserslist@npm:4.30.0"
+"browserslist@npm:4.30.1, browserslist@npm:^4.24.0, browserslist@npm:^4.29.6, browserslist@npm:^4.30.0":
+  version: 4.30.1
+  resolution: "browserslist@npm:4.30.1"
   dependencies:
-    baseline-browser-mapping: "npm:^2.11.45"
+    baseline-browser-mapping: "npm:^2.11.46"
     caniuse-lite: "npm:^1.0.30001835"
-    electron-to-chromium: "npm:^1.5.513"
-    node-releases: "npm:^2.0.70"
-    update-browserslist-db: "npm:^1.4.0"
+    electron-to-chromium: "npm:^1.5.517"
+    node-releases: "npm:^2.0.72"
+    update-browserslist-db: "npm:^1.4.1"
   bin:
     browserslist: cli.js
-  checksum: 10c0/87264522d89744c2078ec23130ecde05a666cf2460e26e5a6f510f7208686ea5ab26d7302bdd4bbfca38dfeff844608028f9ac9716fa9ce5a06ff4c01e6a18b8
+  checksum: 10c0/ebab56e703eaa447e744ab8ac9a7fc55b53838fd4db18417875960d400748a6c27f51172f1847b811a99335d633c55febbb789d2da4416b49dfe9a253713e40e
   languageName: node
   linkType: hard
 
@@ -5240,10 +5240,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"electron-to-chromium@npm:^1.5.513":
-  version: 1.5.513
-  resolution: "electron-to-chromium@npm:1.5.513"
-  checksum: 10c0/02038849e92cc6e06f20cf83def5aaa7121e9deba6f82bf7b999691adf7c93182590eb0296505102516b65b5ae8f1378a2d6fd0437e0f2f48c47d01dfa9c9d90
+"electron-to-chromium@npm:^1.5.517":
+  version: 1.5.518
+  resolution: "electron-to-chromium@npm:1.5.518"
+  checksum: 10c0/96d69f1cfca499094713b098023efe54fd8f5ed3a8f03809146946d60825fbf80b7f05e8b4d73b2bad0323f9f1c3aae0b20f460d6d2cb91215eaa23c8f6dec54
   languageName: node
   linkType: hard
 
@@ -8939,10 +8939,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-releases@npm:^2.0.70":
-  version: 2.0.70
-  resolution: "node-releases@npm:2.0.70"
-  checksum: 10c0/54d21b25ebbca612597d79a20d720b3b09717e9364e363532885813b7c977d496e68adc29d29247bc5eb10103cc20b7f632b7ecfed4abb95b27834ab391de3ed
+"node-releases@npm:^2.0.72":
+  version: 2.0.72
+  resolution: "node-releases@npm:2.0.72"
+  checksum: 10c0/a74730aceec76720c30cc1229255d09ad6fa33e3ac51abe00b6b3f85789d283de661c8c7f309bc730cff05c984badf965ec37f97fa5df81c4fcb90514a897a77
   languageName: node
   linkType: hard
 
@@ -12798,9 +12798,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"update-browserslist-db@npm:^1.4.0":
-  version: 1.4.0
-  resolution: "update-browserslist-db@npm:1.4.0"
+"update-browserslist-db@npm:^1.4.1":
+  version: 1.4.1
+  resolution: "update-browserslist-db@npm:1.4.1"
   dependencies:
     escalade: "npm:^3.2.0"
     picocolors: "npm:^1.1.1"
@@ -12808,7 +12808,7 @@ __metadata:
     browserslist: ">= 4.21.0"
   bin:
     update-browserslist-db: cli.js
-  checksum: 10c0/9ae7bb9d6c830e338e9a5b8e7d197e909467b8906df0cfcfe573da10fc96e4d5756260c3597efb00f7b5f515de5a613051b77b0dc8688d80e4c1b5c6b7ad4595
+  checksum: 10c0/29ca4e1051dde3a035533f615e337aa89c76c2f8842f9d9470d7b5b9ac4b1dde80bf82c580322c8d9c3acb46edb403a786b65ec760552f9d330ec8d187b37f23
   languageName: node
   linkType: hard
 
