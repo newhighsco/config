@@ -28,7 +28,7 @@
     "autoprefixer": "10.7.1",
     "caniuse-lite": "1.0.30001835",
     "postcss-flexbugs-fixes": "5.0.2",
-    "postcss-preset-env": "11.6.3"
+    "postcss-preset-env": "11.6.4"
   },
   "devDependencies": {
     "postcss-cli": "12.0.0"
